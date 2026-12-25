@@ -30,7 +30,7 @@ jobs:
           path: dist/VPS-Radar-Windows.exe
 
   build-macos:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,7 +47,7 @@ jobs:
           mkdir -p dist/dmg_stage
           cp -R "dist/VPS实时雷达.app" dist/dmg_stage/
           ln -s /Applications dist/dmg_stage/Applications
-          hdiutil create -volname "VPS实时雷达" -srcfolder dist/dmg_stage -ov -format UDZO dist/VPS-Radar-macOS-arm64.dmg
+          hdiutil create -volname "VPS-Radar" -srcfolder dist/dmg_stage -ov -format UDZO dist/VPS-Radar-macOS-arm64.dmg
       - uses: actions/upload-artifact@v4
         with:
           name: VPS-Radar-macOS

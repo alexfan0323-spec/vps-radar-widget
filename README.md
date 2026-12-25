@@ -90,7 +90,8 @@ curl -fsSL https://raw.githubusercontent.com/alexfan0323-spec/vps-radar-widget/m
 
 ## 视频教程与更多资源
 
-- **视频教程频道（B 站 / YouTube）**：欢迎关注订阅，获取完整实操演示与 iOS 原生 App 上架进度
+- **YouTube 官方频道（AI白嫖实验室）**：[https://www.youtube.com/@cloudpure_radar](https://www.youtube.com/@cloudpure_radar)（欢迎订阅观看完整实操演示与 iOS 原生 App 上架进度）
+- **B 站频道**：搜索关注 **AI白嫖实验室**
 - **永久免费云服务器申请指南（Oracle / AWS / Azure）**：https://vpsrouter.dpdns.org/free-vps
 - **高性价比 VPS 实时库存与监控看板**：https://vpsrouter.dpdns.org
 

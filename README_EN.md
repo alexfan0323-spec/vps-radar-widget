@@ -58,6 +58,7 @@ Run `vps-radar` anytime to open the interactive management menu:
 
 ## Links & Resources
 
+- **YouTube Channel (AI白嫖实验室 / CloudPure Radar)**: https://www.youtube.com/@cloudpure_radar
 - **Free VPS Guide**: https://vpsrouter.dpdns.org/free-vps
 - **VPS Live Stock & Radar**: https://vpsrouter.dpdns.org
 
