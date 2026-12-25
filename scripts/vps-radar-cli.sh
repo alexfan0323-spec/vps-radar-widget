@@ -12,7 +12,7 @@ KEY_PATH="/root/.ssh/id_ed25519_monitor"
 PROBE_PATH="/usr/local/bin/vps-readonly-probe.sh"
 
 LISTEN_PORT=8088
-REPO_RAW_BASE="https://raw.githubusercontent.com/alexfan0323-spec/VPS-/main"
+REPO_RAW_BASE="https://raw.githubusercontent.com/alexfan0323-spec/vps-radar-widget/main"
 if [[ -f "$ENV_FILE" ]]; then
   # shellcheck disable=SC1090
   . "$ENV_FILE"

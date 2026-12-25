@@ -41,7 +41,7 @@
 ### 1. Deploy Server Hub on Your VPS
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alexfan0323-spec/VPS-/main/scripts/install-hub.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alexfan0323-spec/vps-radar-widget/main/scripts/install-hub.sh | bash
 ```
 
 Run `vps-radar` anytime to open the interactive management menu:

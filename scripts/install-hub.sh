@@ -5,7 +5,7 @@
 
 set -euo pipefail
 
-REPO_RAW_BASE="${VPS_RADAR_RAW_BASE:-https://raw.githubusercontent.com/alexfan0323-spec/VPS-/main}"
+REPO_RAW_BASE="${VPS_RADAR_RAW_BASE:-https://raw.githubusercontent.com/alexfan0323-spec/vps-radar-widget/main}"
 INSTALL_DIR="/opt/vps-monitor"
 VENV_DIR="${INSTALL_DIR}/.venv"
 KEY_PATH="/root/.ssh/id_ed25519_monitor"

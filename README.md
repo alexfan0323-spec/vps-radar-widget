@@ -50,7 +50,7 @@
 登录任意一台 Linux VPS（支持 Debian / Ubuntu / CentOS / Rocky / Alma / Alpine），执行：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alexfan0323-spec/VPS-/main/scripts/install-hub.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alexfan0323-spec/vps-radar-widget/main/scripts/install-hub.sh | bash
 ```
 
 按提示回车即可完成安装（支持自定义节点名或留空默认使用主机名、自动检测系统服务、可选开启 IP 录屏脱敏）。
