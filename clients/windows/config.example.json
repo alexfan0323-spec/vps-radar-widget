@@ -1,0 +1,6 @@
+{
+  "api_url": "https://monitor.example.com/api/nodes-status?token=YOUR_48_CHAR_TOKEN",
+  "dashboard_url": "https://monitor.example.com",
+  "refresh_seconds": 60,
+  "lang": "auto"
+}

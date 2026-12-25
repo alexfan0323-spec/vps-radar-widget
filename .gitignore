@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.build-venv/
+build/
+dist/
+*.spec
+config.json
+nodes.json
+.monitor_token
+.env

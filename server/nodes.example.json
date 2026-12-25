@@ -1,0 +1,15 @@
+{
+  "mask_ip": false,
+  "refresh_interval_minutes": 2,
+  "nodes": [
+    {
+      "alias": "local-main",
+      "label": "",
+      "host": "127.0.0.1",
+      "port": 22,
+      "ssh_user": "root",
+      "display_ip": "",
+      "local": true
+    }
+  ]
+}
